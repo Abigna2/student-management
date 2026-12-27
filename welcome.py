@@ -1,1 +1,1 @@
-print("Welcome to Student Management")
+print("Welcome Students! Explore your courses.")
